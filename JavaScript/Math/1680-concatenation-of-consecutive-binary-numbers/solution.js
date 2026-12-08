@@ -16,5 +16,6 @@ class Solution:
             bit+=1
 
         return ans
-            for i in 
+            for i in temp[::-1]:
+                if i==
             
