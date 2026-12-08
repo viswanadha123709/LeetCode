@@ -1,4 +1,4 @@
-        for i in range(k):
+        while True:
             if n%k==0:
                 return turns
             n*=10
