@@ -16,11 +16,12 @@
         while (b > 0) {
             if (b % 2 == 1) {
                 ans = (ans * a) % mod;
-            }
-            a = (a * a) % mod;
-            b /= 2;
-        }
+        for (int i = n; i > 0; i--) {
+            String temp = Integer.toBinaryString(i);
+        long bit = 0;
 
-        return ans;
-    }
-}
+        long ans = 0;
+
+class Solution {
+    public int concatenatedBinary(int n) {
+        long mod = (long)(1e9 + 7);
