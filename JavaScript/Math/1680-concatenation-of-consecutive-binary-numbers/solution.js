@@ -6,7 +6,7 @@ class Solution:
             return (a%mod + b%mod)%mod
         
         bit=0        
-        for i in range(1,n+1):
+        for i in range(n,0):
             temp=bin(i)[2:]
         return ans
             for j in temp[::-1]:
