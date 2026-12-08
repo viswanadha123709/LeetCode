@@ -13,4 +13,5 @@ class Solution:
         turns=1
             turns+=1
         while n<k:
+            n*
 
