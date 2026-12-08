@@ -7,6 +7,6 @@
                 return -1
             clock.add(n%k)
             turns+=1
-        return -1
+        
             turns+=1
 
