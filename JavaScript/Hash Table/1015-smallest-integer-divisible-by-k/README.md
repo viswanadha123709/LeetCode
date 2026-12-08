@@ -12,7 +12,10 @@ Return the length of n. If there is no such n, return -1.
 Note: n may not fit in a 64-bit signed integer.
 
  
-OriginalPython3Example 1:
+
+Original
+Python3
+Example 1:
 
 Input: k = 1
 Output: 1
@@ -34,16 +37,16 @@ Explanation: The smallest answer is n = 111, which has length 3.
 
 
  
+
 Constraints:
 
-
-	1 <= k <= 105
+1 <= k <= 105
 
 ---
 
 ## 📊 Submission Details
 
-- **Submitted On:** 12/8/2026, 2:47:27 PM
+- **Submitted On:** 12/8/2026, 2:47:37 PM
 - **Language:** `Hash Table`, `Math`, `Pigeonhole Principle`
 - **Runtime:** N/A 
 - **Memory:** N/A 
