@@ -5,9 +5,9 @@ class Solution:
         def add(a,b):
             return (a%mod + b%mod)%mod
         
-        bit=        
+        bit=0        
         for i in range(1,n+1):
-            arr.append(bin(i)[2:])
+            bin(i)[2:]
         final=''.join(arr)
         bit=0
         for i in final[::-1]:
