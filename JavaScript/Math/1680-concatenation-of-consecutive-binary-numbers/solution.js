@@ -5,6 +5,6 @@ class Solution:
         def add(a,b):
             return (a%mod + b%mod)%mod
         
-        def calculate(n,curr):
-            
+        def calculate(n,):
+
             
