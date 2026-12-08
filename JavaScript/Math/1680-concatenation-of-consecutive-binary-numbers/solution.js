@@ -4,7 +4,6 @@
                     ans=add(ans,2**bit)
                 bit+=1
         return ans
-             convert into java
         bit=0        
         for i in range(n,0,-1):
             return (a%mod + b%mod)%mod
