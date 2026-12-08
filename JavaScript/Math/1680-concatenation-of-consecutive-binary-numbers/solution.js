@@ -1,16 +1,10 @@
-class Solution:
-    def concatenatedBinary(self, n: int) -> int:
-        mod=(10**9) + 7
-        ans=0
-        def add(a,b):
-            return (a%mod + b%mod)%mod
-        
-        bit=0        
-        for i in range(n,0):
+        for i in range(n,0,-1):
             temp=bin(i)[2:]
-        return ans
             for j in temp[::-1]:
                 if j=='1':
                     ans=add(ans,2**bit)
-                bit+=1
-            
+        bit=0        
+        
+            return (a%mod + b%mod)%mod
+        def add(a,b):
+        ans=0
