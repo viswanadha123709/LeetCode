@@ -7,7 +7,7 @@ class Solution:
         
         bit=0        
         for i in range(1,n+1):
-            bin(i)[2:]
+            temp=bin(i)[2:]
         final=''.join(arr)
         bit=0
         for i in final[::-1]:
@@ -16,4 +16,5 @@ class Solution:
             bit+=1
 
         return ans
+            for i in 
             
