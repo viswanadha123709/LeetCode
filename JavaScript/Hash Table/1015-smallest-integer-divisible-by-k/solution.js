@@ -3,5 +3,6 @@ class Solution:
         n=1
         
         for i in range(k):
-            if n
+            if n%k=0:
+                return n
 
