@@ -42,7 +42,7 @@ Constraints:
 
 ## 📊 Submission Details
 
-- **Submitted On:** 12/8/2026, 4:00:03 PM
+- **Submitted On:** 12/8/2026, 4:00:13 PM
 - **Language:** `Math`, `Bit Manipulation`, `Simulation`
 - **Runtime:** N/A 
 - **Memory:** N/A 
