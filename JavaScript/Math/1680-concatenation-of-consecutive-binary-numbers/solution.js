@@ -1,7 +1,7 @@
             for j in temp[::-1]:
             temp=bin(i)[2:]
                 if j=='1':
-                    ans+=pow
+                    ans=add(ans,2**bit
                 bit+=1
         return ans
             
