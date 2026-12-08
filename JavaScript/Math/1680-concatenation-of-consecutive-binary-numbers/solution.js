@@ -8,3 +8,9 @@
             return (a%mod + b%mod)%mod
         def add(a,b):
         ans=0
+class Solution:
+    def concatenatedBinary(self, n: int) -> int:
+        mod=(10**9) + 7
+                bit+=1
+        return ans
+            
