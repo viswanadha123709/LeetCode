@@ -13,5 +13,7 @@ class Solution:
         turns=1
             turns+=1
         while n<k:
-            n*
+            n*=10
+            n+=1
+            turns+
 
