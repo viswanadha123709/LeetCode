@@ -1,7 +1,7 @@
             for j in temp[::-1]:
             temp=bin(i)[2:]
                 if j=='1':
-                    ans=add(ans,2**bit
+                    ans=add(ans,2**bit)
                 bit+=1
         return ans
             
@@ -13,3 +13,4 @@
         ans=0
         mod=(10**9) + 7
     def concatenatedBinary(self, n: int) -> int:
+class Solution:
