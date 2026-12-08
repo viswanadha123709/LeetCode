@@ -1,8 +1,1 @@
-        for i in range(k):
-            if n%k==0:
-                return i+1
-            n*=10
-        return -1
-        
-            n+=1
-
+l
