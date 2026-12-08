@@ -4,7 +4,7 @@
                     ans=add(ans,2**bit)
                 bit+=1
         return ans
-        bit=0        
+        bit=        
         for i in range(n,0,-1):
             return (a%mod + b%mod)%mod
         
