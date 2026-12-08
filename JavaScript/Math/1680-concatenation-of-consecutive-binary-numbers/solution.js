@@ -5,3 +5,6 @@ class Solution:
         ans=0
         def add(a,b):
             return (a%mod + b%mod)%mod
+        arr=[]
+        for i in range(1,n+1):
+            arr.append(bin(i)[2:])
