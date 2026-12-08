@@ -46,7 +46,7 @@ Constraints:
 
 ## 📊 Submission Details
 
-- **Submitted On:** 12/8/2026, 2:58:16 PM
+- **Submitted On:** 12/8/2026, 2:58:26 PM
 - **Language:** `Hash Table`, `Math`, `Pigeonhole Principle`
 - **Runtime:** N/A 
 - **Memory:** N/A 
