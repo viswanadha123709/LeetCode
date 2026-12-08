@@ -18,5 +18,6 @@ class Solution:
         return ans
             for j in temp[::-1]:
                 if j=='1':
-                    ans
+                    ans=add(ans,2**bit
+                )
             
