@@ -8,7 +8,10 @@
 Given an integer n, return the decimal value of the binary string formed by concatenating the binary representations of 1 to n in order, modulo 109 + 7.
 
  
-OriginalPython3Example 1:
+
+Original
+Python3
+Example 1:
 
 Input: n = 1
 Output: 1
@@ -33,16 +36,16 @@ After modulo 109 + 7, the result is 505379714.
 
 
  
+
 Constraints:
 
-
-	1 <= n <= 105
+1 <= n <= 105
 
 ---
 
 ## 📊 Submission Details
 
-- **Submitted On:** 12/8/2026, 3:46:43 PM
+- **Submitted On:** 12/8/2026, 3:46:53 PM
 - **Language:** `Math`, `Bit Manipulation`, `Simulation`
 - **Runtime:** N/A 
 - **Memory:** N/A 
