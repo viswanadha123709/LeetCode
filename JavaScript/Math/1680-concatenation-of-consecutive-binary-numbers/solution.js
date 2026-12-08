@@ -8,3 +8,12 @@ class Solution:
         arr=[]
         for i in range(1,n+1):
             arr.append(bin(i)[2:])
+        final=''.join(arr)
+        bit=0
+        for i in final[::-1]:
+            if i=='1':
+                ans=add(ans,2**bit)
+            bit+=1
+
+        return ans
+            
