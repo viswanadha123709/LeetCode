@@ -1,10 +1,10 @@
             temp=bin(i)[2:]
             for j in temp[::-1]:
                 if j=='1':
-                    ans=add(ans,bit)
-                bit*=2
+                    ans=add(ans,2**bit)
+                bit+=1
         return ans
-        bit=1        
+        bit=        
         for i in range(n,0,-1):
             return (a%mod + b%mod)%mod
         
