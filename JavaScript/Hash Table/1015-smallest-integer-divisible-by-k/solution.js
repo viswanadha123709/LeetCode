@@ -5,10 +5,10 @@
             n+=1
             turns+=1
             n+=1
-            n*=10
-        while n<k:
             if n%k in clock:
                 return -1
             clock.add(n%k)
             turns+=1
-        
+            n*=10
+        while n<k:
+        turns=1
